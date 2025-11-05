@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>G-FinWise: AI-Powered Personal Finance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @layer base {
+        :root {
+          --background: 210 40% 98%; /* slate-50 */
+          --foreground: 215 28% 17%; /* slate-900 */
+          --card: 0 0% 100%; /* white */
+          --card-foreground: 215 28% 17%;
+          --popover: 0 0% 100%;
+          --popover-foreground: 215 28% 17%;
+          --primary: 221 83% 53%; /* indigo-600 */
+          --primary-foreground: 0 0% 100%; /* white */
+          --secondary: 210 40% 96.1%; /* slate-100 */
+          --secondary-foreground: 215 28% 17%;
+          --muted: 210 40% 96.1%;
+          --muted-foreground: 215 16% 47%; /* slate-600 */
+          --accent: 210 40% 94.1%; /* slate-200 */
+          --accent-foreground: 215 28% 17%;
+          --destructive: 0 84% 60%; /* red-500 */
+          --destructive-foreground: 0 0% 100%;
+          --border: 210 40% 93.1%; /* slate-200 */
+          --input: 210 40% 93.1%;
+          --ring: 221 83% 53%;
+          --success: 142 71% 45%; /* green-600 */
+          --warning: 38 92% 50%; /* yellow-500 */
+        }
+
+        .dark {
+          --background: 215 28% 17%; /* slate-900 */
+          --foreground: 0 0% 98%; /* slate-50 */
+          --card: 215 25% 27%; /* slate-800 */
+          --card-foreground: 0 0% 98%;
+          --popover: 215 28% 17%;
+          --popover-foreground: 0 0% 98%;
+          --primary: 221 83% 63%; /* indigo-500 */
+          --primary-foreground: 215 28% 17%;
+          --secondary: 215 25% 27%; /* slate-800 */
+          --secondary-foreground: 0 0% 98%;
+          --muted: 215 16% 47%; /* slate-700 */
+          --muted-foreground: 215 20% 65%; /* slate-400 */
+          --accent: 215 16% 47%;
+          --accent-foreground: 0 0% 98%;
+          --destructive: 0 63% 51%; /* red-600 */
+          --destructive-foreground: 0 0% 98%;
+          --border: 215 20% 30%; /* slate-700 */
+          --input: 215 20% 30%;
+          --ring: 221 83% 63%;
+          --success: 142 61% 55%; /* green-500 */
+          --warning: 48 96% 50%; /* yellow-400 */
+        }
+      }
+      .label-style { @apply block text-sm font-medium text-muted-foreground mb-1; }
+      .input-field { @apply flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 transition-colors; }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              border: 'hsl(var(--border))',
+              input: 'hsl(var(--input))',
+              ring: 'hsl(var(--ring))',
+              background: 'hsl(var(--background))',
+              foreground: 'hsl(var(--foreground))',
+              primary: {
+                DEFAULT: 'hsl(var(--primary))',
+                foreground: 'hsl(var(--primary-foreground))',
+              },
+              secondary: {
+                DEFAULT: 'hsl(var(--secondary))',
+                foreground: 'hsl(var(--secondary-foreground))',
+              },
+              destructive: {
+                DEFAULT: 'hsl(var(--destructive))',
+                foreground: 'hsl(var(--destructive-foreground))',
+              },
+              muted: {
+                DEFAULT: 'hsl(var(--muted))',
+                foreground: 'hsl(var(--muted-foreground))',
+              },
+              accent: {
+                DEFAULT: 'hsl(var(--accent))',
+                foreground: 'hsl(var(--accent-foreground))',
+              },
+              popover: {
+                DEFAULT: 'hsl(var(--popover))',
+                foreground: 'hsl(var(--popover-foreground))',
+              },
+              card: {
+                DEFAULT: 'hsl(var(--card))',
+                foreground: 'hsl(var(--card-foreground))',
+              },
+              success: 'hsl(var(--success))',
+              warning: 'hsl(var(--warning))',
+              danger: 'hsl(var(--destructive))',
+            },
+            borderRadius: {
+              lg: `0.5rem`,
+              md: `calc(0.5rem - 2px)`,
+              sm: `calc(0.5rem - 4px)`,
+            },
+          },
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.3.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.417.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

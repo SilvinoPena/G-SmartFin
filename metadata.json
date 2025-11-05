@@ -1,0 +1,5 @@
+{
+  "name": "G-SmartFin: Finanças Pessoais com Inteligência Artificial",
+  "description": "O G-SmartFin é um sistema de gestão de finanças pessoais baseado em princípios de contabilidade profissional. Ele utiliza o poder da inteligência artificial Gemini do Google para classificação automática de transações, insights financeiros e aconselhamento orientado a objetivos. O aplicativo oferece um conjunto abrangente de ferramentas, incluindo um painel de controle, gerenciamento de transações, plano de contas e relatórios financeiros importantes, como o Balanço Patrimonial e a Demonstração de Resultados.",
+  "requestFramePermissions": []
+}
